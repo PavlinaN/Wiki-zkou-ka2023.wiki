@@ -1,0 +1,1 @@
+[odkaz někam](https://link-url-here.org)
